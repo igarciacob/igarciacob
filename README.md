@@ -1,11 +1,12 @@
 ## Hola, soy Inma 👋
-Desarrolladora web 
+Desarrolladora Web especializada en soluciones internas e intranets a medida. Después de un paréntesis enriquecedor viviendo en el extranjero y cuidando de mi familia, he vuelto con energía renovada y enfocándome al 100 % en reciclarme con tecnologías web actuales para retomar mi carrera profesional.
 
+🌱 Aprendiendo ahora: React y Spring Boot
 
-- 🌱 Aprendiendo ahora: React y Spring Boot
  ##
-- 📫 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](igarciacob@gmail.com)
+ 📫Contacto:  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](igarciacob@gmail.com)
   [![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/inmaculada-garcía-cob-5b137971)
+
 
 ## 🛠️ Tecnologías y herramientas
  
