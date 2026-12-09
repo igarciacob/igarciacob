@@ -1,9 +1,13 @@
 ## Hola, soy Inma 👋
-Desarrolladora Web especializada en soluciones internas e intranets a medida. Después de un paréntesis enriquecedor viviendo en el extranjero y cuidando de mi familia, he vuelto con energía renovada y enfocándome al 100 % en reciclarme con tecnologías web actuales para retomar mi carrera profesional.
+
+Desarrolladora Web especializada en soluciones internas e intranets a medida. Después de un paréntesis enriquecedor viviendo en el extranjero y cuidando de mi familia, he vuelto con energía renovada y enfocándome al 100 % en reciclarme con tecnologías web actuales para retomar mi carrera profesional
+
+##
 
 🌱 Aprendiendo ahora: React y Spring Boot
 
  ##
+ 
  📫Contacto:  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](igarciacob@gmail.com)
   [![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/inmaculada-garcía-cob-5b137971)
 
@@ -13,10 +17,11 @@ Desarrolladora Web especializada en soluciones internas e intranets a medida. De
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript%20(ES6%2B)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
   
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
