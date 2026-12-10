@@ -9,7 +9,7 @@ Desarrolladora Web especializada en soluciones internas e intranets a medida. De
  ##
  
  📫Contacto:  [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](igarciacob@gmail.com)
-  [![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/inmaculada-garcía-cob-5b137971)
+  [![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/inmaculada-garcía-cob-5b137971)
 
 
 ## 🛠️ Tecnologías y herramientas
